@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poema Interactivo</title>
+    <style>
+        body {
+            background-color: #fef4e1;
+            font-family: 'Courier New', Courier, monospace;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .poema {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            grid-template-rows: repeat(6, auto);
+            grid-gap: 10px;
+            font-size: 24px;
+            color: #333;
+            font-weight: bold;
+        }
+        .line {
+            margin: 0;
+            padding: 10px;
+            display: inline-block;
+            transition: all 0.3s ease;
+            letter-spacing: 3px;
+        }
+
+       
+        .line:hover {
+            transform: scale(1.2) rotate(10deg) translateY(-5px); 
+            cursor: pointer;
+            font-size: 26px;
+            color: #fff; 
+        }
+
+        
+        .line.girar:hover {
+            transform: scale(1.2) rotate(360deg) translateY(-5px);
+            font-size: 26px;
+            color: #fff; 
+        }
+
+        .line:nth-child(odd) {
+            color: #ff6347;
+        }
+        .line:nth-child(even) {
+            color: #32cd32; 
+        }
+        .line:nth-child(1) { color: #ff6347; }
+        .line:nth-child(2) { color: #32cd32; }
+        .line:nth-child(3) { color: #ff9900; }
+        .line:nth-child(4) { color: #0000ff; }
+        .line:nth-child(5) { color: #800080; }
+        .line:nth-child(6) { color: #ff4500; }
+        .line:nth-child(7) { color: #008000; }
+        .line:nth-child(8) { color: #8b008b; }
+        .line:nth-child(9) { color: #ff1493; }
+        .line:nth-child(10) { color: #ffd700; }
+        .line:nth-child(11) { color: #ff1493; }
+        .line:nth-child(12) { color: #ff6347; }
+
+        .line:hover {
+            background-color: transparent; 
+            color: #1f77b4; 
+            transform: scale(1.2) rotate(10deg) translateY(-5px);
+        }
+
+        .poema {
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+    <div class="poema">
+        <div class="line">dias</div>
+        <div class="line girar">dias</div> 
+        <div class="line">dias</div>
+        <div class="line">dias</div>
+        <div class="line girar">sem</div> 
+        <div class="line">uma</div>
+        <div class="line girar">linha</div> 
+        <div class="line">deum só dia</div>
+        <div class="line">esperança</div>
+        <div class="line">expoeta expira:</div>
+        <div class="line girar">sphynx</div>
+        <div class="line">gypt y g</div>
+        <div class="line">L EMBRAS</div>
+        <div class="line">es DEMIMLYG</div>
+        <div class="line">se</div>
+        <div class="line girar">minh</div> 
+        <div class="line">a</div>
+        <div class="line">mor</div>
+        <div class="line">- E avião voas?</div>
+        <div class="line">- Heli s sim sem ar</div>
+        <div class="line">amemor</div>
+        <div class="line">fim</div>
+        <div class="line">confin</div>
+        <div class="line">sim</div>
+        <div class="line girar">sterter</div> 
+        <div class="line">ritcula: separamante</div>
+        <div class="line">OH SE ME</div>
+        <div class="line">tele NÃO</div>
+        <div class="line">- Urge t g b sds vg filhazeredo pt</div>
+        <div class="line">segur sos</div>
+        <div class="line">se só seguramór</div>
+        <div class="line">LEMBRA E QUANTO</div>
+    </div>
+</body>
+</html>
